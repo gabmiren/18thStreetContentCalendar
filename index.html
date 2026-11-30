@@ -3556,6 +3556,16 @@ function buildGrid(){
  Object.assign(a,{date:"2026-11-30",time:"18:00",status:"Scheduled",draftNote:"v3, 74.8 s. Scheduled in Metricool (auto-publish Reel, cover ob_v2_cover.png, alt text) for Mon 30 Nov 6:00 PM ET, 7:00 AM MYT Tue (Gabriel). Jay's “You can't skip ahead” is 30 min later. Music rights check still open."});
  a.changes.push("30 Nov MYT: scheduled for 7:00 AM MYT (Gabriel)."); })();
 
+// ---- 1 Dec MYT: Order blocks v4 (Gabriel): rebuilt with the Kallaway playbook, new Mark voice ----
+(function(){ const a=POSTS.find(p=>p.title==="Order blocks, explained simply"); if(!a) return;
+ Object.assign(a,{video:"https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/c824e688-865e-4655-b780-7131b984260f.mp4",cover:"img/ob_v4_cover.png",
+  hook:"“Order blocks, explained so simply you won't need another video. And most traders box the wrong candle.” A dashed box lands on the wrong candle, gets crossed out, then the right one is boxed in teal.",
+  beats:"Snapback hook → stakes (reading the chart backwards) → definition plus footprint metaphor → bullish → 2–3 candles = 1 box → rehook “Now flip it” → bearish → why it works → rehook “the third is the one people miss” → 3 checks → when it's done → walkthrough on an example chart → send to a friend, part 2 fair value gaps.",
+  audio:"New Mark take (Eleven v4, Higgsfield, 83.6 s); Gabriel's track 20 LU under the voice, same seamless loop; Gabriel's SFX re-timed (whoosh per section, pops on boxes, flip on the crossed-out box, swoosh on BOOM, pen on the checks, dings on done and part 2). -14.0 LUFS, peak -2.3 dBTP.",
+  caption:"Order blocks, explained simply\n\nMost traders box the wrong candle. An order block is the last opposite candle before a big, strong move, the footprint big buyers left behind. Before you box one, check that the move left a gap, that it broke a recent high or low, and that price hasn't come back to it yet.\n\nSend this to a friend who still boxes every candle. Part 2 is fair value gaps.\n\nFutures trading involves substantial risk and may result in losses. Educational content, not financial advice. Voiceover generated with AI.",
+  draftNote:"v4 (1 Dec MYT), 86.7 s. Ready to swap into the Metricool post; Metricool still holds v3 until Gabriel swaps it. Metricool shows the post at Mon 30 Nov 2:00 PM Buenos Aires (noon ET, 1:00 AM MYT Tue), earlier than the 7:00 AM MYT first set. Draft for legal and Jay. Music rights check still open."});
+ a.changes.push("v4 (Gabriel): rebuilt with the Kallaway playbook: snapback hook with a crossed-out wrong box, stakes line, footprint metaphor, two rehooks, a walkthrough on an example chart, a share CTA; new voice, effects and cover."); })();
+
 // ---- On-screen editing. Edits are an overlay on the published data: saved to the artifact's shared store when it is available (owner writes), and always in this browser. ----
 const EKEY="cal18-edits-v1";
 let EDITS={ig:{},x:{},pub:{},add:{ig:[],x:[]},del:{}}, EDB=null, EDITING=false, EWHERE="this browser", EERR="";
