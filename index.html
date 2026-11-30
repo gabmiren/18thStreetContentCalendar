@@ -3551,6 +3551,11 @@ function buildGrid(){
  a.draftNote="v3 (30 Nov MYT), 74.8 s. Draft for legal and Jay. Not scheduled. Music rights check needed: commercial track on a brand account.";
  a.changes.push("v3 (Gabriel): music too loud in v2 (a -20 dB gain on a -6 LUFS master left it only 6 dB under Mark); now set 20 LU under the voice by measurement."); })();
 
+// ---- 30 Nov MYT: Order blocks v3 scheduled in Metricool for Tue 1 Dec 7:00 AM MYT, Mon 30 Nov 6:00 PM ET (Gabriel) ----
+(function(){ const a=POSTS.find(p=>p.title==="Order blocks, explained simply"); if(!a) return;
+ Object.assign(a,{date:"2026-11-30",time:"18:00",status:"Scheduled",draftNote:"v3, 74.8 s. Scheduled in Metricool (auto-publish Reel, cover ob_v2_cover.png, alt text) for Mon 30 Nov 6:00 PM ET, 7:00 AM MYT Tue (Gabriel). Jay's “You can't skip ahead” is 30 min later. Music rights check still open."});
+ a.changes.push("30 Nov MYT: scheduled for 7:00 AM MYT (Gabriel)."); })();
+
 // ---- On-screen editing. Edits are an overlay on the published data: saved to the artifact's shared store when it is available (owner writes), and always in this browser. ----
 const EKEY="cal18-edits-v1";
 let EDITS={ig:{},x:{},pub:{},add:{ig:[],x:[]},del:{}}, EDB=null, EDITING=false, EWHERE="this browser", EERR="";
