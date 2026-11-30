@@ -3535,6 +3535,15 @@ function buildGrid(){
   changes:["v1: built from the reference reel's structure and layout, optimised script (tighter hook, open loop before the checks, invalidation rule, save CTA)."]});
 })();
 
+// ---- 30 Nov MYT: Order blocks v2 (Gabriel): hook title "Order blocks / explained simply", music swapped to his chosen track ----
+(function(){ const a=POSTS.find(p=>p.title==="Order blocks, explained simply"); if(!a) return;
+ Object.assign(a,{video:"https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/af1accbd-7f03-475d-9639-72d4c48d8a09.mp4",cover:"img/ob_v2_cover.png",
+  hook:"Two-line title from frame 0: “Order blocks / explained simply”, with an order block drawing on.",
+  audio:"Mark (Eleven v4, Higgsfield); music: Gabriel's chosen track (Tyler, the Creator, “Gone, Gone / Thank You”) at -20 dB, played once then looped on its 4-bar repeat (6.29 s from 17.40 s); Gabriel's SFX. -14.0 LUFS, peak -2.5 dB.",
+  draftNote:"v2 (30 Nov MYT), 74.8 s. Draft for legal and Jay. Not scheduled. Music rights check needed: commercial track on a brand account."});
+ a.notes=(a.notes||"")+" Commercial music: Instagram may mute or block it on a business account when uploaded through Metricool; legal to confirm before posting.";
+ a.changes.push("v2 (Gabriel): hook title “Order blocks / explained simply”; “The simple version” note removed; music swapped to his track at -20 dB, looped seamlessly."); })();
+
 // ---- On-screen editing. Edits are an overlay on the published data: saved to the artifact's shared store when it is available (owner writes), and always in this browser. ----
 const EKEY="cal18-edits-v1";
 let EDITS={ig:{},x:{},pub:{},add:{ig:[],x:[]},del:{}}, EDB=null, EDITING=false, EWHERE="this browser", EERR="";
