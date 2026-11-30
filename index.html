@@ -3522,6 +3522,19 @@ function buildGrid(){
  (p.changes=p.changes||[]).push("26 Nov: v3 (10% faster, new header and track, outro removed) and the four-ticks cover; moved to Fri 27 Nov 8:00 AM ET (9:00 PM MYT); Metricool updated (Gabriel).");
 })();
 
+// ---- 30 Nov MYT: Order blocks explainer (All traders should know), modelled on Gabriel's viral reference reel ----
+(function(){ if(POSTS.find(p=>p.title==="Order blocks, explained simply")) return;
+ POSTS.push({date:"2026-12-01",time:"12:00",week:"2026-W49",title:"Order blocks, explained simply",format:"Reel",platform:"Instagram",board:"All traders should know",pillar:"Futures education & strategies",
+  production:"Motion explainer laid out like the reference (title top, chart centre, labels, note line, one-line highlighted subtitle), dark sketch look, Mark voice via Higgsfield",skill:"18th-street-motion-design",status:"Review",gstate:"ready",compliance:"Pending",
+  video:"https://d2ol7oe51mr4n9.cloudfront.net/user_3LHWvJJRZifcPv7vxD3eF8SiaxU/3e4c6d37-d4b2-45f3-b2cd-d19ebbec00da.mp4",cover:"img/ob_v1_cover.png",
+  audio:"Mark (Eleven v4, Higgsfield); lofi technology bed; Gabriel's SFX: whoosh and pen on each section, pops on boxes, swoosh on BOOM, dings on the recap ticks. -14.0 LUFS, peak -2.4 dB.",
+  hook:"“I'm going to teach you order blocks so simple you won't need another video on them.” with an order block drawing on from frame 0.",
+  beats:"Definition → bullish → 2–3 candles = 1 box → bearish → why it works → 3 checks (strong move with gap, breaks structure, still fresh) → mark high to low → when it's done → recap checklist → save, part 2 fair value gaps.",
+  caption:"Order blocks, explained simply\n\nAn order block is the last opposite candle before a big, strong move. Two or three in a row? Put one box around them. Then check three things: a strong move that leaves a gap, a break of structure, and a block that's still fresh.\n\nSave this for your next chart. Part 2 is fair value gaps.\n\nFutures trading involves substantial risk and may result in losses. Educational content, not financial advice. Voiceover generated with AI.",
+  notes:"Education only: “why it works” framed as “the idea is”; no stop placement instructions. Commits to a part 2 on fair value gaps.",draftNote:"v1 (30 Nov MYT), 74.8 s. Draft for legal and Jay. Not scheduled.",
+  changes:["v1: built from the reference reel's structure and layout, optimised script (tighter hook, open loop before the checks, invalidation rule, save CTA)."]});
+})();
+
 // ---- On-screen editing. Edits are an overlay on the published data: saved to the artifact's shared store when it is available (owner writes), and always in this browser. ----
 const EKEY="cal18-edits-v1";
 let EDITS={ig:{},x:{},pub:{},add:{ig:[],x:[]},del:{}}, EDB=null, EDITING=false, EWHERE="this browser", EERR="";
