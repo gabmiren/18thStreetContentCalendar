@@ -1,0 +1,14 @@
+Order blocks, explained so simply you won't need another video. And most traders box the wrong candle.
+Box the wrong one, and you're reading the chart backwards. Here's the right one.
+An order block is the last opposite candle before a big, strong move. Think of it as the footprint big buyers left behind.
+Price falls, one last down candle, then boom, it shoots up. That last down candle is a bullish order block.
+Two or three down candles in a row? Put one box around all of them.
+Now flip it, because this is where people get it backwards. The last up candle before a big drop is a bearish order block.
+The idea is that big players couldn't fill all their orders at once. So when price comes back to that zone, they often step in again.
+But not every candle counts. Check three things. The third is the one people miss.
+One: the move away is strong and fast, and leaves a gap.
+Two: it breaks a recent high, or a recent low for bearish.
+Three: price hasn't come back yet. Fresh blocks only.
+And if price closes straight through the box, the block is done.
+Here's how it looks on a chart. Find the last down candle, check the strong move, the broken high, and that it's still fresh. Then box it from its high to its low.
+Send this to a friend who still boxes every candle. Part two is fair value gaps.
