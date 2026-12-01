@@ -3566,6 +3566,19 @@ function buildGrid(){
   date:"2026-11-30",time:"12:00",status:"Scheduled",draftNote:"v4 (1 Dec MYT), 86.7 s. Swapped into the Metricool post (Gabriel): auto-publish Reel with the v4 video, cover ob_v4_cover.png, caption and alt text, Mon 30 Nov 12:00 PM ET (1:00 AM MYT Tue), the slot the post already held. Draft for legal and Jay. Music rights check still open."});
  a.changes.push("v4 (Gabriel): rebuilt with the Kallaway playbook: snapback hook with a crossed-out wrong box, stakes line, footprint metaphor, two rehooks, a walkthrough on an example chart, a share CTA; new voice, effects and cover."); })();
 
+// ---- 1 Dec MYT: WINTERGOLD26 promo (Jay's code, 40% off all plans through 31 Dec), CardStack cut scheduled (Gabriel) ----
+(function(){ if(POSTS.find(p=>p.title==="WINTERGOLD26: 40% off every plan")) return;
+ POSTS.push({date:"2026-12-01",time:"04:00",week:"2026-W49",title:"WINTERGOLD26: 40% off every plan",format:"Reel",platform:"Instagram",board:"Promo",pillar:"Offers",
+  production:"Pump-style motion (motiongraphics2 kit, 18th Street colours): original fees on 3D cards slashed on the beat, 2x2 grid of new fees, code typed into a card, lockup end card with fine print",skill:"motiongraphics2",status:"Scheduled",gstate:"ready",compliance:"Pending",
+  video:"vid/wintergold26_cardstack.mp4",cover:"img/wintergold26_cardstack_cover.png",
+  audio:"soulprodmusic movement (royalty-free, repo bgm) with UI effects; -14.7 LUFS, peak -4.4 dBTP.",
+  hook:"“WINTERGOLD26: 40% off every plan” over four cards showing $265, $525, $1,000 and $1,595, each slashed on the beat.",
+  caption:"WINTERGOLD26: 40% off every plan through December 31\n\nEnter the code at checkout for 40% off the one-time fee on every plan. The $50K plan drops from $525 to $315, and the $150K plan from $1,595 to $957. No subscription, and the same standard in every phase.\n\nPhases 1–4 are simulated with notional capital. Payouts, advancement and profitability are not guaranteed. Futures trading involves substantial risk.",
+  notes:"Offer from Jay in Slack (27 Nov): code WINTERGOLD26, 40% off all plans, good till 31 Dec. Fees from the 3 Nov site check; re-check before posting. End card fine print: code terms, simulated phases, risk line.",
+  draftNote:"CardStack v3, 12 s. Scheduled in Metricool (auto-publish Reel, custom cover) for Tue 1 Dec 4:00 AM ET, 5:00 PM MYT, four hours before Order blocks (Gabriel).",
+  changes:["1 Dec MYT: five promo options made (A-Bars, B-Ticket, C-WithWithout in the sketch look; NumberPortal and CardStack in the motiongraphics2 style). Gabriel picked CardStack: original fees on the cards with a slash, NumberPortal's end card."]});
+})();
+
 // ---- On-screen editing. Edits are an overlay on the published data: saved to the artifact's shared store when it is available (owner writes), and always in this browser. ----
 const EKEY="cal18-edits-v1";
 let EDITS={ig:{},x:{},pub:{},add:{ig:[],x:[]},del:{}}, EDB=null, EDITING=false, EWHERE="this browser", EERR="";
